@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">School Widget Public</string>
+    <string name="w_large">Расписание · большой</string>
+    <string name="w_wide">Расписание · 2×1</string>
+    <string name="w_mini">Минуты до звонка · 1×1</string>
+    <string name="w_button">Отметка в школе · 1×1</string>
+    <string name="d_large">Текущий урок, кабинет, кольцо с минутами и список уроков дня</string>
+    <string name="d_wide">Минуты до звонка и следующий предмет</string>
+    <string name="d_mini">Кольцо с минутами до звонка</string>
+    <string name="d_button">Кнопка: пришёл в школу / ушёл</string>
+</resources>
